@@ -1,0 +1,8 @@
+.venv/
+data/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+# local run output (absolute paths, workspace URLs); results are summarised in the README
+logs/

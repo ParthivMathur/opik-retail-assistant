@@ -1,0 +1,9 @@
+opik>=2.2
+litellm>=1.80
+fastembed>=0.7
+numpy>=2.0
+pandas>=2.2
+pyarrow>=17
+streamlit>=1.50
+python-dotenv>=1.0
+opik-optimizer>=3.2
