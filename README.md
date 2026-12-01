@@ -91,12 +91,9 @@ The held-out set is small, so treat these as directional. The prompts are in `pr
 
 ## Data
 
-- **Products:** [Qdrant/hm_ecommerce_products](https://huggingface.co/datasets/Qdrant/hm_ecommerce_products)
-  (105,126 products, CC BY 4.0).
-- **Purchases** (recommendation eval only): transactions from the H&M Personalized Fashion Recommendations
-  via a [Hugging Face copy](https://huggingface.co/datasets/dinhlnd1610/HM-Personalized-Fashion-Recommendations).
-- **Price and stock are synthetic** (the product dataset has neither): a stable price per product from its
-  product group's band, ~90% in stock. See `retail/ingest.py`.
+- **Datasets:** [Qdrant/hm_ecommerce_products](https://huggingface.co/datasets/Qdrant/hm_ecommerce_products)
+  (105,126 products, CC BY 4.0), and transactions from the H&M Personalized Fashion Recommendations
+  via [Hugging Face](https://huggingface.co/datasets/dinhlnd1610/HM-Personalized-Fashion-Recommendations).
 
 ## Config (`.env`)
 
