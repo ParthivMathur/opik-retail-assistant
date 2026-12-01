@@ -89,18 +89,14 @@ larger changes are reported.
 (each run twice), named products found 0.91 → 1.00 and follow-ups with a matching product 0.86 → 1.00.
 The held-out set is small, so treat these as directional. The prompts are in `prompts/`.
 
-## Data and caveats
+## Data
 
 - **Products:** [Qdrant/hm_ecommerce_products](https://huggingface.co/datasets/Qdrant/hm_ecommerce_products)
   (105,126 products, CC BY 4.0).
 - **Purchases** (recommendation eval only): transactions from the H&M Personalized Fashion Recommendations
-  Kaggle competition, via a [Hugging Face copy](https://huggingface.co/datasets/dinhlnd1610/HM-Personalized-Fashion-Recommendations)
-  that lists no licence. This repo does not redistribute the data; check the competition's data terms
-  before using it.
+  via a [Hugging Face copy](https://huggingface.co/datasets/dinhlnd1610/HM-Personalized-Fashion-Recommendations).
 - **Price and stock are synthetic** (the product dataset has neither): a stable price per product from its
   product group's band, ~90% in stock. See `retail/ingest.py`.
-- No product images (the dataset's image URLs no longer resolve) and no login; behaviour lives in the session.
-- This is an independent demo. H&M is not involved.
 
 ## Config (`.env`)
 
